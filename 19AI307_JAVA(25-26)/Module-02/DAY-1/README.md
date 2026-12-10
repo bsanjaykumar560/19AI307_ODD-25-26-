@@ -1,4 +1,4 @@
-# Ex.No:2(A) CLASS AND OBJECT
+[# Ex.No:2(A) CLASS AND OBJECT
 
 ## QUESTION:
 Define a class Car with brand (String), color (String), and year (int). Create 2 different objects of Car  Assign values to attributes. Print the details of both cars.import java.util.Scanner;
@@ -86,3 +86,4 @@ Therefore,the program successfully creates two Car objects and assigns values to
 
 
 
+](https://github.com/bsanjaykumar560/19AI307_ODD-25-26-)
